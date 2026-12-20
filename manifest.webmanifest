@@ -1,0 +1,17 @@
+{
+  "name": "নিউজ কার্ড স্টুডিও",
+  "short_name": "নিউজ কার্ড",
+  "description": "ফেসবুক পেজের জন্য বাংলা নিউজ ফটো কার্ড তৈরির এডিটর",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b57e3",
+  "theme_color": "#0b57e3",
+  "lang": "bn",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
